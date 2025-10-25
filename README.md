@@ -1,57 +1,68 @@
-# Sample Hardhat 3 Beta Project (`mocha` and `ethers`)
+echo "# 🚀 My Hardhat Project – Day 2 Progress Log
 
-This project showcases a Hardhat 3 Beta project using `mocha` for tests and the `ethers` library for Ethereum interactions.
+Welcome to *Day 2* of my Hardhat learning journey!  
+This project was initialized using *Hardhat v3.0.9* with *Mocha + Ethers.js* setup.
 
-To learn more about the Hardhat 3 Beta, please visit the [Getting Started guide](https://hardhat.org/docs/getting-started#getting-started-with-hardhat-3). To share your feedback, join our [Hardhat 3 Beta](https://hardhat.org/hardhat3-beta-telegram-group) Telegram group or [open an issue](https://github.com/NomicFoundation/hardhat/issues/new) in our GitHub issue tracker.
+---
 
-## Project Overview
+## 🧠 What I Learned Today
+- How to initialize a new Hardhat 3 project using the \mocha-ethers\ template.  
+- Installed and configured essential dependencies:
+  - \hardhat@^3.0.9\
+  - \@nomicfoundation/hardhat-toolbox-mocha-ethers\
+  - \ethers@^6.14.0\
+  - \typescript@~5.8.0\
+- Ran Solidity + Mocha test suites successfully.
+- Understood how \ignition\ modules handle contract deployment.
+- Practiced git commands:
+  - \git init\, \git add .\, \git commit\, \git branch -M main\, and \git push\.
 
-This example project includes:
+---
 
-- A simple Hardhat configuration file.
-- Foundry-compatible Solidity unit tests.
-- TypeScript integration tests using `mocha` and ethers.js
-- Examples demonstrating how to connect to different types of networks, including locally simulating OP mainnet.
+## 🧪 Test Results
+Both Solidity and Mocha tests passed ✅  
 
-## Usage
+\\\`
+Running Solidity tests
+✔ test_InitialValue()
+✔ test_IncByZero()
+✔ testFuzz_Inc(uint8)
 
-### Running Tests
+Running Mocha tests
+✔ Should emit Increment event when inc() is called
+✔ The sum of Increment events matches the current value
+\\\`
 
-To run all the tests in the project, execute the following command:
+---
 
-```shell
-npx hardhat test
-```
+## 🧱 Current Structure
+\\\`
+my-hardhat-project/
+├── contracts/
+│   ├── Counter.sol
+│   └── Counter.t.sol
+├── ignition/modules/
+│   └── Counter.ts
+├── scripts/
+│   └── send-op-tx.ts
+├── test/
+│   └── Counter.ts
+├── hardhat.config.ts
+└── package.json
+\\\`
 
-You can also selectively run the Solidity or `mocha` tests:
+---
 
-```shell
-npx hardhat test solidity
-npx hardhat test mocha
-```
+## 🌍 Next Steps (Day 3 Goals)
+- Write a new Solidity contract with constructor parameters.
+- Deploy to a *local Hardhat network* and *Sepolia testnet*.
+- Experiment with events and transaction receipts.
+- Update the README with deployment results.
 
-### Make a deployment to Sepolia
+---
 
-This project includes an example Ignition module to deploy the contract. You can deploy this module to a locally simulated chain or to Sepolia.
-
-To run the deployment to a local chain:
-
-```shell
-npx hardhat ignition deploy ignition/modules/Counter.ts
-```
-
-To run the deployment to Sepolia, you need an account with funds to send the transaction. The provided Hardhat configuration includes a Configuration Variable called `SEPOLIA_PRIVATE_KEY`, which you can use to set the private key of the account you want to use.
-
-You can set the `SEPOLIA_PRIVATE_KEY` variable using the `hardhat-keystore` plugin or by setting it as an environment variable.
-
-To set the `SEPOLIA_PRIVATE_KEY` config variable using `hardhat-keystore`:
-
-```shell
-npx hardhat keystore set SEPOLIA_PRIVATE_KEY
-```
-
-After setting the variable, you can run the deployment with the Sepolia network:
-
-```shell
-npx hardhat ignition deploy --network sepolia ignition/modules/Counter.ts
-```
+### 🧑‍💻 Author
+*Osita-1*  
+Learning blockchain development one day at a time 💪  
+🔗 [https://github.com/Osita-1/my-hardhat-project](https://github.com/Osita-1/my-hardhat-project)
+" > README.md 
